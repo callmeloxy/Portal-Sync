@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0
+
+\## PortalSync 1.1.0 — toutes les statistiques \- Mode Pont : le mod envoie maintenant \*\*toutes les lignes\*\* des statistiques des joueurs (blocs minés, créatures tuées, objets fabriqués, utilisés, cassés, ramassés, jetés, morts par créature, statistiques générales), boss de mods compris \- Nouveau réglage \`\[bridge\] fullStats\` (activé par défaut) pour n'envoyer que le résumé \- Protocole public : nouvelle capacité \`stats\_full\` et message \`player\_stats\_full\` (compatible avec les anciens bots) \- Minecraft 1.16.5, 1.19.2, 1.20.1 (Forge, Fabric) et 1.21.1 (Forge, NeoForge, Fabric)
+
 ## 1.0.0
 
 ### PortalSync 1.0.0 — first public release
